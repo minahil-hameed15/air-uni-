@@ -1,3 +1,3 @@
 # air-uni
 Student: Minahil Hameed
-Bahu Campus Sub branch
+Student: Maryam Fatima (BSAI)
